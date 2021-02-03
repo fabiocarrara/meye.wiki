@@ -24,7 +24,7 @@ Dropdown menu that allows choosing different models [coming soon...]
 * Size: The size of the ROI in pixels. The ROI must be squared
 * Track Pupil [This function allows to enable/disable the pupil's tracking. It is designed to keep the pupil in the middle of the ROI. This function enhances performances and allows tracking the eye's movements.]
 
-You can also adjust ROI size and position using [Drag&Drop](https://en.wikipedia.org/wiki/Drag_and_drop) commands in the video. The bottom right corner is used to resize the ROI. The upper left corner is designed to resize the ROI.
+You can also adjust ROI size, and position using [Drag&Drop](https://en.wikipedia.org/wiki/Drag_and_drop) commands in the video. The bottom right corner is used to resize the ROI. The upper left corner is designed to resize the ROI.
 
 ## PREDICTIONS
 This section allows adjusting the output of MEYE. 
@@ -52,7 +52,7 @@ Table with a real-time preview of the acquired data.
 * Auto-Update: enable\disable real-time data table.
 * Update Table: Manual update of the table
 * Clear Data: Delete all the acquired data
-* Export to CSV: Write data to CSV file
+* Export to CSV: Write data to [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file
 
 **WARNING** This feature can affect the frame rate. We recommend turning off this feature if a high frame rate is required and real-time applications.
 
