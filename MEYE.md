@@ -1,6 +1,6 @@
 
 MEYE tool is a free and open-source tool to perform [pupillometry](https://en.wikipedia.org/wiki/Pupillometry) in real-time (or on videos) in different subjects (human and mice) and in different experimental conditions (head-fixation, virtual reality, [2-photon](https://en.wikipedia.org/wiki/Two-photon_excitation_microscopy) [calcium imaging](https://en.wikipedia.org/wiki/Calcium_imaging) ...)
-To access MEYE visit the page [pupillometry.it](www.pupillometry.it).
+To access MEYE visit the page [pupillometry.it](https://www.pupillometry.it).
 Wait until the GUI loading and the [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network) model is finished. Once loaded, you can use MEYE without any internet connection.
 MEYE has been tested on [Microsoft Edge](https://www.microsoft.com/en-us/edge), [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) and [Google Chrome](https://www.google.com/chrome/?brand=BNSD&gclid=CjwKCAiAsOmABhAwEiwAEBR0Zjw-o6Wv4nA7GD7v4FDw_8J7ZMMEpoOXZT7BFE7b-QlFlgxSAzAhgBoCfeUQAvD_BwE&gclsrc=aw.ds).
 
@@ -36,7 +36,7 @@ This section allows adjusting the output of MEYE.
 This section allows controlling the input trigger events during recording or streaming videos. Triggers can be accessed through keystroke: Trigger_1 (T),  Trigger_2 (Y).
 
 ## OPTIONS
-* Clear on Resume: anable\disable clear the recorded data when resuming the video.
+* Clear on Resume: enable\disable clear the recorded data when resuming the video.
 
 ## PLOT 
 This section contains the real-time data plot. 
