@@ -1,5 +1,6 @@
+[[images/meye_web_demo2.gif|alt=Meye Demo]]
 
-MEYE tool is a free and open-source tool to perform [pupillometry](https://en.wikipedia.org/wiki/Pupillometry) in real-time (or on videos) in different subjects (human and mice) and in different experimental conditions (head-fixation, virtual reality, [2-photon](https://en.wikipedia.org/wiki/Two-photon_excitation_microscopy) [calcium imaging](https://en.wikipedia.org/wiki/Calcium_imaging) ...). To access MEYE visit the page
+**MEYE** tool is a free and open-source tool to perform [pupillometry](https://en.wikipedia.org/wiki/Pupillometry) in real-time (or on videos) in different subjects (human and mice) and in different experimental conditions (head-fixation, virtual reality, [2-photon](https://en.wikipedia.org/wiki/Two-photon_excitation_microscopy) [calcium imaging](https://en.wikipedia.org/wiki/Calcium_imaging) ...). To access MEYE visit the page
 
 > [pupillometry.it](https://www.pupillometry.it)
 
