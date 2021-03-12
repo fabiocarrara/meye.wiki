@@ -9,6 +9,15 @@ MEYE has been tested on up-to-date versions of [Microsoft Edge](https://www.micr
 
 We describe the tool UI sections and features below.
 
+## HARDWARE REQUIREMENTS
+Ideally, any plug&play USB camera should work. We tested only USB [M12 lens ](https://en.wikipedia.org/wiki/S-mount_(CCTV_lens)) near-[infrared](https://en.wikipedia.org/wiki/Infrared) (850nm and 940nm) webcams. These webcams are really cheap and can be found easily online. The setup used in humans is composed of:
+* _**[USB CAMERA](https://www.amazon.it/gp/product/B08GLRY4LJ/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)**_ 
+* _**[VARIFOCAL OBJECTIVE](https://www.amazon.it/TOOGOO-obiettivo-pollici-varifocale-sicurezza/dp/B07BNJCD18/ref=dp_prsubs_1?pd_rd_i=B07BNJCD18&psc=1)**_
+* _**[IR LIGHT SOURCE](https://www.amazon.it/gp/product/B01M0DBHOB/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)**_
+* _**[IR POWER SUPPLY](https://www.amazon.it/gp/product/B01AA83VHA/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)**_
+
+Depending on the arrangement of your setup, you should buy a [camera tripod](https://www.amazon.com/UBeesize-Horizontal-Adjustable-Recording-Photography/dp/B085ZD5QRZ/ref=sr_1_20?dchild=1&keywords=camera+tripod&qid=1615534831&sr=8-20). For stable recordings use a [chin rest](https://www.opt.uh.edu/research-at-uhco/uhcotech/headspot/) in a low light environment.
+
 ## DEMOS
 
 [[images/DEMOS.png|alt=Demo Section]]
