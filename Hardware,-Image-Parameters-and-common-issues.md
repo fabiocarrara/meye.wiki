@@ -1,4 +1,5 @@
 This section lists the best practices to use MEYE.
+# Hardware
 ## IR Illuminators
 The most important factor to obtain the best performances is to use the right illumination.
 There are plenty of possible solutions to illuminate the eye properly in infrared light.
@@ -18,6 +19,7 @@ On principle, any USB camera is suitable to perform pupillometry using MEYE, eve
 ## Chinrest
 Our advice in humans is to use Chinrests. Even if in principle is possible to perform pupillometry with non-head-fixed subjects, the best practice is to stabilize the head using Chinrests. There are a lot of cheap solutions, like [this](https://github.com/nimh-nif/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments).
 
+# Common Issues
 ## Underestimation of pupil size
 This issue is given most probably by non-sufficient illumination of the eye. 
 One possible solution is to adjust the illumination of the eye or the exposure of the camera.
