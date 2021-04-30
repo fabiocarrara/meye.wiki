@@ -1,4 +1,4 @@
-This section lists the best practices to use MEYE at its best.
+This section lists the best practices to use MEYE.
 ## IR Illuminators
 The most important factor to obtain the best performances is to use the right illumination.
 There are plenty of possible solutions to illuminate the eye properly in infrared light.
