@@ -20,10 +20,10 @@ On principle, any USB camera is suitable to perform pupillometry using MEYE, eve
 Our advice in humans is to use Chinrests. Even if in principle is possible to perform pupillometry with non-head-fixed subjects, the best practice is to stabilize the head using Chinrests. There are a lot of cheap solutions, like [this](https://github.com/nimh-nif/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments).
 
 # Common Issues
-## Underestimation of pupil size
+## Underestimation(Overestimation of pupil size
 This issue is given most probably by non-sufficient illumination of the eye. 
 One possible solution is to adjust the illumination of the eye or the exposure of the camera.
-If this is not possible or does not resolve the problem you can try lowering the prediction threshold. This tool can be found on the left side of the GUI, under the PREDICTION menu (see below).
+If this is not possible or does not resolve the problem you can try change the prediction threshold. This tool can be found on the left side of the GUI, under the PREDICTION menu (see below).
 
 ## Multiple pupils detection
 This is a common issue that we resolved using mathematical morphology. If you experience this issue try enabling the checkbox "morphology" and/or adjusting the threshold. These tools can be found on the left side of the GUI, under the PREDICTION menu.
