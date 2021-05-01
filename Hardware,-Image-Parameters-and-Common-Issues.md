@@ -30,6 +30,11 @@ This is a common issue that we resolved using mathematical morphology. If you ex
 
 [[images/PREDICTION.png|alt=Prediction Section]]
 
+## Reading .AVI files
+For now, there is no way to perform offline pupillometry on .avi files using the web app. This is due to HTML5 programming policies and does not depends on us.
+There are two possible workarounds for this problem:
+   * Using the Python 3 Jupyter Notebook for offline pupillometry: [pupillometryOfflineVideos.ipynb](https://github.com/LeonardoLupori/meye/blob/notebookForOffline/pupillometryOfflineVideos.ipynb).
+   * Converting the .avi file to another [HTML5 supported format](https://en.wikipedia.org/wiki/HTML5_video).
 
 
 ## Other Issues
