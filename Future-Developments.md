@@ -1,14 +1,15 @@
 ## TODO [in order of expected appearance]
 
 1. Image enhancement tools :white_check_mark: 
-   * Contrast :white_check_mark: 
-   * Luminance :white_check_mark: 
-   * Inversion :heavy_check_mark:
-2. Smartphone dedicated GUI :white_check_mark: 
+   * Adjust Contrast :white_check_mark: 
+   * Adjust Luminance :white_check_mark: 
+   * Color Inversion :heavy_check_mark:
+2. Mathematical morphology tools :white_check_mark: 
+   * Correcting Multiple pupils :heavy_check_mark:
+   * Customized pipelines :white_check_mark: 
+3. Smartphone/Tablet dedicated GUIs :white_check_mark: 
    * Android :white_check_mark: 
    * iPhone :white_check_mark: 
-3. Mathematical morphology tools :white_check_mark: 
-   * customized pipelines :white_check_mark: 
 4. Advanced offline ROI editing :white_check_mark: 
    * Edit single frame errors :white_check_mark: 
    * Labeling image :white_check_mark: 
