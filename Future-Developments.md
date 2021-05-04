@@ -1,8 +1,8 @@
 ## TODO [in order of expected appearance]
 
 1. Image enhancement tools :white_check_mark: 
-   * Adjust Contrast :white_check_mark: 
-   * Adjust Luminance :white_check_mark: 
+   * Adjust Contrast :heavy_check_mark:
+   * Adjust Luminance :heavy_check_mark:
    * Color Inversion :heavy_check_mark:
 2. Mathematical morphology tools :white_check_mark: 
    * Correcting Multiple pupils :heavy_check_mark:
