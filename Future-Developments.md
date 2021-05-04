@@ -13,8 +13,10 @@
 4. Advanced offline ROI editing :white_check_mark: 
    * Edit single frame errors :white_check_mark: 
    * Labeling image :white_check_mark: 
+5. Advanced Training :white_check_mark: 
    * Train the CNN with user labeled data :white_check_mark: 
-5. Downloadable standalone application for all OS :white_check_mark: 
-6. Integration with psychopy :white_check_mark: 
-7. Integration with matlab :white_check_mark: 
-8. Integration with pavlovia :white_check_mark: 
+   * Local training on the fly :white_check_mark:
+6. Downloadable standalone application for all OS :white_check_mark: 
+7. Integration with psychopy :white_check_mark: 
+8. Integration with matlab :white_check_mark: 
+9. Integration with pavlovia :white_check_mark: 
