@@ -1,0 +1,1 @@
+Automatic event triggering can be provided by using Arduino DUE and the library [keyboard](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/). This library is able to emulate a keyboard using Arduino DUE board.
