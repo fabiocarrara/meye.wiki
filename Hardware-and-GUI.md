@@ -58,6 +58,7 @@ This section allows adjusting the output of MEYE.
 
 This section allows controlling the input trigger events during recording or streaming videos.
 Triggers can be accessed through keystroke: _**Trigger_1**_ (Q),  _**Trigger_2**_ (W),  _**Trigger_3**_ (E),  _**Trigger_4**_ (R).
+An alternative way to trigger keystrokes using Arduino is described [[here| Triggering]].
 
 ## OPTIONS
 
