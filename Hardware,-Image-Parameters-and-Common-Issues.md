@@ -17,7 +17,7 @@ On principle, any USB camera is suitable to perform pupillometry using MEYE, eve
 
 
 ## Chinrest
-Our advice in humans is to use Chinrests. Even if in principle is possible to perform pupillometry with non-head-fixed subjects, the best practice is to stabilize the head using Chinrests. There are a lot of cheap solutions, like [this](https://github.com/nimh-nif/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments).
+Our advice in humans is to use Chinrests. Even if in principle is possible to perform pupillometry with non-head-fixed subjects, the best practice is to stabilize the head using Chinrests. There are a lot of cheap solutions, like [this](https://github.com/nimh-nif/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments) or [this](https://www.opt.uh.edu/research-at-uhco/uhcotech/headspot/).
 
 # Common Issues
 ## Underestimation(Overestimation of pupil size
