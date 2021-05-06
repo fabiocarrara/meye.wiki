@@ -3,7 +3,7 @@ This section lists the best practices to use MEYE.
 ## IR Illuminators
 The most important factor to obtain the best performances is to use the right illumination.
 There are plenty of possible solutions to illuminate the eye properly in infrared light.
-For now, we employed only IR-LED, because they provide a stable and powerful light.
+For now, we employed only IR-LED, because they provide a stable, invisible, and powerful light.
 Infrared light illuminators commonly mount two different kinds of LED: 
 * 850nm the most frequently used in [CCTV](https://en.wikipedia.org/wiki/Closed-circuit_television) applications. The majority of the cameras perform very well using this kind of illuminator. Even non-night vision cameras have a certain degree in detecting this light, in particular after the removal of IR-cut filters. One of the downsides of this kind of LED is that they produce a [faint red glow](https://ipvm-uploads.s3.amazonaws.com/uploads/embedded_image/eada873801f48ddfb315cc20e6763dc5a276ca81864d0e4efe510963dc7d98a9/23394014-b9f4-4fb1-b76a-dcb38224176f.png) in the visible light, that is detected by the subject and it can interfere with some kind of experiment. We use these LEDs in almost all kinds of experiments.
 * 940nm These kinds of LED do not emit any detectable visible light, but not all cameras detect this wavelength. For this reason, before buying a 940nm illuminator double check if the camera is suitable for these wavelengths. We use these LEDs only in experiments in which the subjects wear [VR headsets](https://en.wikipedia.org/wiki/Virtual_reality_headset).
