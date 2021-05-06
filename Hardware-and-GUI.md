@@ -6,7 +6,7 @@ Ideally, any plug&play USB camera should work. We tested only USB [M12 lens ](ht
 * _**[IR LIGHT SOURCE](https://www.amazon.it/gp/product/B01M0DBHOB/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)**_
 * _**[IR POWER SUPPLY](https://www.amazon.it/gp/product/B01AA83VHA/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)**_
 
-Depending on the arrangement of your setup, you should buy a [camera tripod](https://www.amazon.com/UBeesize-Horizontal-Adjustable-Recording-Photography/dp/B085ZD5QRZ/ref=sr_1_20?dchild=1&keywords=camera+tripod&qid=1615534831&sr=8-20). For stable recordings use a [chin rest](https://www.opt.uh.edu/research-at-uhco/uhcotech/headspot/) in a low light environment.
+Depending on the arrangement of your setup, you should buy a [camera tripod](https://www.amazon.com/UBeesize-Horizontal-Adjustable-Recording-Photography/dp/B085ZD5QRZ/ref=sr_1_20?dchild=1&keywords=camera+tripod&qid=1615534831&sr=8-20). For stable recordings use a [chin rest](https://github.com/nimh-nif/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments) in a low light environment.
 
 # GUI
 ## DEMOS
