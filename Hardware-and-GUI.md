@@ -30,7 +30,7 @@ This section allows to choose a file from the hard disk or enable real-time inpu
 
 [[images/MODEL.png|alt=Model Section]]
 
-Dropdown menu that allows choosing different models [coming soon...]
+Dropdown menu that allows choosing different [[models|MEYE-Models]]
 
 ## ROI
 
