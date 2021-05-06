@@ -10,6 +10,8 @@ MEYE has been tested on up-to-date versions of [Microsoft Edge](https://www.micr
 
 [[HARDWARE & GUI|Hardware-and-GUI]]
 
+[[MODELS|MEYE-Models]]
+
 [[FUTURE DEVELOPEMNTS|Future-Developments]]
 
 [[ADVICES & COMMON ISSUES| Hardware,-Image-Parameters-and-common-issues]]
