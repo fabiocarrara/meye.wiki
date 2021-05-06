@@ -10,6 +10,8 @@
 2. Mathematical morphology tools :white_check_mark: 
    * Correcting Multiple pupils :heavy_check_mark:
    * Customized pipelines :white_check_mark: 
+4. Advanced event synchronization :white_check_mark: 
+   * Lab Streaming Layer
 3. Smartphone/Tablet dedicated GUIs :white_check_mark: 
    * Android :white_check_mark: 
    * iPhone :white_check_mark: 
