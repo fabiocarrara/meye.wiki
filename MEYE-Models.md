@@ -7,5 +7,6 @@ Currently, we trained 3 kind of models:
 |          | Unet | DeepLab-ResNet-50 | DeepLab-MobileNet-V2 |
 |----------|------|-------------------|----------------------|
 | Accuracy | ...  |                   |                      |
+| FPS      | ...  |                   |                      |
 
 
