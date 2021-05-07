@@ -8,5 +8,6 @@ Currently, we trained 3 kind of models:
 |----------|------|-------------------|----------------------|
 | Accuracy | ...  |                   |                      |
 | FPS      | ...  |                   |                      |
+| Blinks   | ...  |                   |                      |
 
 
