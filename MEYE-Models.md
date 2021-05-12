@@ -1,4 +1,4 @@
-MEYE tool is preloaded with different CNN models, that have different characteristics in terms of accuracy and minimum requirements.
+MEYE tool is preloaded with 3 CNN models, that come with different characteristics in terms of accuracy and minimum requirements.
 Currently, we trained 3 kind of models:
    * [Unet](https://arxiv.org/abs/1505.04597)
    * [DeepLab-ResNet-50](https://arxiv.org/pdf/1606.00915.pdf) 
