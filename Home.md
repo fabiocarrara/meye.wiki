@@ -12,9 +12,9 @@ MEYE has been tested on up-to-date versions of [Microsoft Edge](https://www.micr
 
 [[MODELS|MEYE-Models]]
 
-[[FUTURE DEVELOPEMNTS|Future-Developments]]
-
 [[Hardware, Image Parameters and Common Issues| Hardware,-Image-Parameters-and-common-issues]]
+
+[[FUTURE DEVELOPEMNTS|Future-Developments]]
 
 
 
