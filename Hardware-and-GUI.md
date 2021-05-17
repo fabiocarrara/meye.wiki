@@ -96,6 +96,7 @@ An alternative way to trigger keystrokes using Arduino is described [[here| Trig
 
 This section contains useful links:
 * _**Manual**_ MEYE user manual
+* _**License GPLv3**_ Link to GPLv3 License
 * _**AVI Converter**_ Free web page to convert .AVI into MP4 format
 * _**GitHub Project**_ Link to the GitHub Repository of the project
 * _**Report Bugs**_ If you find a bub please refer to this link
