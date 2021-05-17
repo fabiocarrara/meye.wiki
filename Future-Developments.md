@@ -21,8 +21,8 @@
 5. Advanced Training :white_check_mark: 
    * Periodic Train of the CNN with user labeled data :white_check_mark: 
 6. Downloadable standalone application for all OS :white_check_mark: 
-7. Integration with psychopy :white_check_mark: 
-8. Integration with matlab :white_check_mark: 
-9. Integration with pavlovia :white_check_mark: 
-10. Desktop Standalone Application :white_check_mark: 
+7. Desktop Standalone Application :white_check_mark: 
+8. Integration with psychopy :white_check_mark: 
+9. Integration with matlab :white_check_mark: 
+10. Integration with pavlovia :white_check_mark: 
 11. Dedicated FPGA Hardware :white_check_mark: 
