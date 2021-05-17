@@ -24,7 +24,9 @@ The DEMOS section contains three buttons to see prerecorded [pupillometry](https
 
 ## INPUT
 
-[[images/INPUT.png|alt=Input Section]]
+[[images/INPUT_FILE.png|alt=Input File]]
+
+[[images/INPUT_CAMERA.png|alt=Input Camera]]
 
 This section allows to choose a file from the hard disk or enable real-time input videos:
 * _**Choose File**_ [allows to load a movie from the hard disk] _**NOTE**: files are not uploaded, they will be loaded locally on the browser._
@@ -46,6 +48,24 @@ Dropdown menu that allows choosing different [[models|MEYE-Models]]
 * _**Track Pupil**_: [This function allows to enable/disable the pupil's tracking. It is designed to keep the pupil in the middle of the ROI. This function enhances performances and allows tracking the eye's movements.]
 
 You can also adjust ROI size, and position using [Drag&Drop](https://en.wikipedia.org/wiki/Drag_and_drop) commands in the video. The bottom right corner is used to resize the ROI. The upper left corner is designed to resize the ROI.
+
+## PREPROCESS
+
+[[images/PREPROCESS.png|alt=PREPROCESS Section]]
+
+Image enhancements tools, allowing the manual editing of image parameters:
+
+* _**Contrast**_ Slider that allows to change the image contrast
+* _**Brightness**_ Slider that allows to image brightness
+* _**Gamma**_ Slider that allows to image gamma
+* _**Invert**_ Checkbox that allows to divert image color (useful in particular in 2-photon experiments)
+* _**Reset**_ Button to restore default values
+
+## PREVIEW
+
+[[images/PREVIEW.png|alt=Preview Section]]
+
+This section contains the real-time preview of the ROI image with all the preprocessing applied.
 
 ## PREDICTIONS
 
@@ -69,6 +89,17 @@ An alternative way to trigger keystrokes using Arduino is described [[here| Trig
 [[images/OPTIONS.png|alt=Options Section]]
 
 * _**Clear on Resume**_: enable/disable clear the recorded data when resuming the video.
+
+## LINKS
+
+[[images/LINKS.png|alt=LINKS Section]]
+
+This section contains useful links:
+* _**Manual**_ MEYE user manual
+* _**AVI Converter**_ Free web page to convert .AVI into MP4 format
+* _**GitHub Project**_ Link to the GitHub Repository of the project
+* _**Report Bugs**_ If you find a bub please refer to this link
+
 
 ## PLOT 
 
