@@ -23,7 +23,7 @@ The GUI is composed of the following menus:
 
 This section allows to choose a file from the hard disk or enable real-time input videos:
 * _**Choose File**_: allows to load a movie from the hard disk  
-_**NOTE**: files are not uploaded, they will be loaded locally on the browser._
+> **NOTE**: files are not uploaded, they will be loaded locally on the browser.
 * _**Enable Webcam**_: allows access to a computer webcam. If there is more than one webcam connected to the computer, the browser will ask which webcam to use.
 
 
@@ -96,10 +96,10 @@ You can also adjust ROI size, and position using [Drag&Drop](https://en.wikipedi
 [[images/PREPROCESS.png|alt=PREPROCESS Section]]
 
 Image enhancements tools, allowing the manual editing of image parameters:  
-* _**Contrast**_: Slider that allows to change the image contrast.
-* _**Brightness**_: Slider that allows to image brightness.
-* _**Gamma**_: Slider that allows to image gamma.
-* _**Invert**_: Checkbox that allows to invert image color (useful in particular in 2-photon experiments).
+* _**Contrast**_: Slider that allows to change the image contrast;
+* _**Brightness**_: Slider that allows to image brightness;
+* _**Gamma**_: Slider that allows to image gamma;
+* _**Invert**_: Checkbox that allows to invert image color (useful in particular in 2-photon experiments);
 * _**Reset**_: Button to restore default values.
 
 
@@ -108,10 +108,10 @@ Image enhancements tools, allowing the manual editing of image parameters:
 [[images/PLOT.png|alt=Plot Section]]
 
 This section contains the real-time data plot. 
-* _**Auto-Update**_: enable/disable real-time data plot
-* _**Show only N last samples**_: enable/disable real-time plot for only the N last samples
-* _**Smooth Lines**_: Visual filter of the traces
-* _**Update Plot**_: Manual update of the plot
+* _**Auto-Update**_: enable/disable real-time data plot;
+* _**Show only N last samples**_: enable/disable real-time plot for only the N last samples;
+* _**Smooth Lines**_: Visual filter of the traces;
+* _**Update Plot**_: Manual update of the plot.
 
 > **WARNING**: The plot auto-update feature can hugely affect the frame rate. We recommend turning off this feature if real-time and/or high-framerate applications are required. Enabling 'Show only X last samples' greatly reduces the impact on framerate.
 
@@ -120,10 +120,10 @@ This section contains the real-time data plot.
 [[images/DATA.png|alt=Data Section]]
 
 Table with a real-time preview of the acquired data.  
-* _**Auto-Update**_: enable/disable real-time data table
-* _**Update Table**_: Manual update of the table
-* _**Clear Data**_: Delete all the acquired data
-* _**Export to CSV**_: Write data to [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file
+* _**Auto-Update**_: enable/disable real-time data table;
+* _**Update Table**_: Manual update of the table;
+* _**Clear Data**_: Delete all the acquired data;
+* _**Export to CSV**_: Write data to [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file.
 
 > **WARNING**: The table auto-update feature can partially affect the frame rate. We recommend turning off this feature if real-time and/or high-framerate applications are required.
 
@@ -133,8 +133,8 @@ Table with a real-time preview of the acquired data.
 [[images/LINKS.png|alt=LINKS Section]]
 
 This section contains useful links:
-* _**Manual**_ MEYE user manual
-* _**License GPLv3**_ Link to GPLv3 License
-* _**AVI Converter**_ Free web page to convert .AVI into MP4 format
-* _**GitHub Project**_ Link to the GitHub Repository of the project
-* _**Report Bugs**_ If you find a bug please refer to this link
+* _**Manual**_: MEYE user manual;
+* _**License GPLv3**_: Link to GPLv3 License;
+* _**AVI Converter**_: Free web page to convert .AVI into MP4 format;
+* _**GitHub Project**_: Link to the GitHub Repository of the project;
+* _**Report Bugs**_: If you find a bug please refer to this link.
