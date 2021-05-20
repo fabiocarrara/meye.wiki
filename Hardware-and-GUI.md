@@ -2,7 +2,7 @@
 In this section, the various commands and buttons for using the web GUI are explained.
 
 The GUI is composed of the following menus:
-* [[Input (Camera)/(file)|INPUT]]
+* [Input (Camera)/(file)](input)
 * Model
 * Demos
 * Prediction
