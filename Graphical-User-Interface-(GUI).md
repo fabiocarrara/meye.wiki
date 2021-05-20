@@ -124,7 +124,6 @@ Table with a real-time preview of the acquired data.
 > **WARNING**: The table auto-update feature can partially affect the frame rate. We recommend turning off this feature if real-time and/or high-framerate applications are required.
 
 
-
 ## LINKS
 
 [[images/LINKS.png|alt=LINKS Section]]
@@ -134,4 +133,4 @@ This section contains useful links:
 * _**License GPLv3**_ Link to GPLv3 License
 * _**AVI Converter**_ Free web page to convert .AVI into MP4 format
 * _**GitHub Project**_ Link to the GitHub Repository of the project
-* _**Report Bugs**_ If you find a bub please refer to this link
+* _**Report Bugs**_ If you find a bug please refer to this link
