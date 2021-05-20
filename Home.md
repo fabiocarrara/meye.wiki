@@ -11,13 +11,13 @@ MEYE has been tested on up-to-date versions of [Microsoft Edge](https://www.micr
 
 * [[How to use the GUI|1.-Graphical-User-Interface-(GUI)]]
 
-* [[MODELS|2.-MEYE-Models]]
+* [[Models Used in mEYE|2.-MEYE-Models]]
 
-* [[HARDWARE, IMAGE PARAMETERS AND COMMON ISSUES|3.-Hardware,-Image-Parameters-and-common-issues]]
+* [[Hardware, image parameters and common issues|3.-Hardware,-Image-Parameters-and-common-issues]]
 
-* [[TRIGGERING|Triggering]]
+* [[Triggering|4.-Triggering]]
 
-* [[FUTURE DEVELOPEMNTS|Future-Developments]]
+* [[Future developments|5.-Future-Developments]]
 
 
 
