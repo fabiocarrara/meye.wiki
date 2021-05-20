@@ -9,10 +9,11 @@ The GUI is composed of the following menus:
 * [Triggers](#triggers)
 * [Options](#options)
 * [Input Preview](#input-preview)
-* ROI
-* Preprocess
-* Plot
-* Data
+* [ROI](#roi)
+* [Preprocess](#preprocess)
+* [Plot](#plot)
+* [Data](#data)
+* [Links](#links)
 
 ## INPUT
 
@@ -98,24 +99,6 @@ Image enhancements tools, allowing the manual editing of image parameters:
 * _**Reset**_ Button to restore default values
 
 
-
-
-
-
-
-
-## LINKS
-
-[[images/LINKS.png|alt=LINKS Section]]
-
-This section contains useful links:
-* _**Manual**_ MEYE user manual
-* _**License GPLv3**_ Link to GPLv3 License
-* _**AVI Converter**_ Free web page to convert .AVI into MP4 format
-* _**GitHub Project**_ Link to the GitHub Repository of the project
-* _**Report Bugs**_ If you find a bub please refer to this link
-
-
 ## PLOT 
 
 [[images/PLOT.png|alt=Plot Section]]
@@ -139,3 +122,16 @@ Table with a real-time preview of the acquired data.
 * _**Export to CSV**_: Write data to [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file
 
 > **WARNING**: The table auto-update feature can partially affect the frame rate. We recommend turning off this feature if real-time and/or high-framerate applications are required.
+
+
+
+## LINKS
+
+[[images/LINKS.png|alt=LINKS Section]]
+
+This section contains useful links:
+* _**Manual**_ MEYE user manual
+* _**License GPLv3**_ Link to GPLv3 License
+* _**AVI Converter**_ Free web page to convert .AVI into MP4 format
+* _**GitHub Project**_ Link to the GitHub Repository of the project
+* _**Report Bugs**_ If you find a bub please refer to this link
