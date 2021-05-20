@@ -6,9 +6,9 @@ The GUI is composed of the following menus:
 * [Model](#model)
 * [Demos](#demos)
 * [Prediction](#prediction)
-* Triggers
-* Options
-* Input Preview
+* [Triggers](#triggers)
+* [Options](#options)
+* [Input Preview](#input-preview)
 * ROI
 * Preprocess
 * Plot
@@ -51,6 +51,29 @@ This section allows adjusting the output of MEYE.
 * _**Threshold**_: This value adjusts the sensibility of the predictions. Lower values are more liberal in the prediction, aiming to overestimate the pupil's real size. Higher values tend to produce masks with a more strict criterion and underestimate the real pupil size.
 * _**Morphology**_: enables/disables the [Mathematical Morphology](https://en.wikipedia.org/wiki/Mathematical_morphology) postprocessing.
 
+
+## TRIGGERS
+
+[[images/TRIGGERS.png|alt=Triggers Section]]
+
+This section allows controlling the input trigger events during recording or streaming videos.
+Triggers can be accessed through keystroke: _**Trigger_1**_ (Q),  _**Trigger_2**_ (W),  _**Trigger_3**_ (E),  _**Trigger_4**_ (R).
+An alternative way to trigger keystrokes using Arduino is described [[here| Triggering]].
+
+
+## OPTIONS
+
+[[images/OPTIONS.png|alt=Options Section]]
+
+* _**Clear on Resume**_: enable/disable clear the recorded data when resuming the video.
+
+
+## INPUT PREVIEW
+
+[[images/PREVIEW.png|alt=Preview Section]]
+
+This section contains the real-time preview of the ROI image with all the preprocessing applied.
+
 ## ROI
 
 [[images/ROI.png|alt=ROI Section]]
@@ -74,27 +97,12 @@ Image enhancements tools, allowing the manual editing of image parameters:
 * _**Invert**_ Checkbox that allows to divert image color (useful in particular in 2-photon experiments)
 * _**Reset**_ Button to restore default values
 
-## PREVIEW
-
-[[images/PREVIEW.png|alt=Preview Section]]
-
-This section contains the real-time preview of the ROI image with all the preprocessing applied.
 
 
 
-## TRIGGERS
 
-[[images/TRIGGERS.png|alt=Triggers Section]]
 
-This section allows controlling the input trigger events during recording or streaming videos.
-Triggers can be accessed through keystroke: _**Trigger_1**_ (Q),  _**Trigger_2**_ (W),  _**Trigger_3**_ (E),  _**Trigger_4**_ (R).
-An alternative way to trigger keystrokes using Arduino is described [[here| Triggering]].
 
-## OPTIONS
-
-[[images/OPTIONS.png|alt=Options Section]]
-
-* _**Clear on Resume**_: enable/disable clear the recorded data when resuming the video.
 
 ## LINKS
 
