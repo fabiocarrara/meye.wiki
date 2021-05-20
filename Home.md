@@ -9,7 +9,7 @@ MEYE has been tested on up-to-date versions of [Microsoft Edge](https://www.micr
 
 ## *How to use it* guide
 
-* [[How to use the GUI|Graphical-User-Interface-(GUI)]]
+* [[How to use the GUI|1.-Graphical-User-Interface-(GUI)]]
 
 * [[MODELS|MEYE-Models]]
 
