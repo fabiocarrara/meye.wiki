@@ -5,7 +5,7 @@ The GUI is composed of the following menus:
 * [Input (Camera)/(file)](#input)
 * [Model](#model)
 * [Demos](#demos)
-* Prediction
+* [Prediction](#prediction)
 * Triggers
 * Options
 * Input Preview
@@ -21,9 +21,9 @@ The GUI is composed of the following menus:
 [[images/INPUT_CAMERA.png|alt=Input Camera]]
 
 This section allows to choose a file from the hard disk or enable real-time input videos:
-* _**Choose File**_ [allows to load a movie from the hard disk] _**NOTE**: files are not uploaded, they will be loaded locally on the browser._
-* _**Enable Webcam**_ [allows access to a computer webcam. If there is more than one webcam connected to the computer, the browser will ask which webcam to use.]
-
+* _**Choose File**_: allows to load a movie from the hard disk  
+_**NOTE**: files are not uploaded, they will be loaded locally on the browser._
+* _**Enable Webcam**_: allows access to a computer webcam. If there is more than one webcam connected to the computer, the browser will ask which webcam to use.
 
 
 ## MODEL
@@ -42,7 +42,14 @@ The DEMOS section contains three buttons to see prerecorded [pupillometry](https
 * _**Mouse**_: Prerecorded [Mouse](https://en.wikipedia.org/wiki/Mouse) eye
 * _**2P Mouse**_: Prerecorded mouse eye during [2-photon](https://en.wikipedia.org/wiki/Two-photon_excitation_microscopy) [calcium imaging](https://en.wikipedia.org/wiki/Calcium_imaging)
 
+## PREDICTION
 
+[[images/PREDICTION.png|alt=Prediction Section]]
+
+This section allows adjusting the output of MEYE. 
+* _**Periods (ms)**_: allows deferring each frame's processing. This function is generally used to stabilize framerate.
+* _**Threshold**_: This value adjusts the sensibility of the predictions. Lower values are more liberal in the prediction, aiming to overestimate the pupil's real size. Higher values tend to produce masks with a more strict criterion and underestimate the real pupil size.
+* _**Morphology**_: enables/disables the [Mathematical Morphology](https://en.wikipedia.org/wiki/Mathematical_morphology) postprocessing.
 
 ## ROI
 
@@ -73,14 +80,7 @@ Image enhancements tools, allowing the manual editing of image parameters:
 
 This section contains the real-time preview of the ROI image with all the preprocessing applied.
 
-## PREDICTIONS
 
-[[images/PREDICTION.png|alt=Prediction Section]]
-
-This section allows adjusting the output of MEYE. 
-* _**Periods (ms)**_: allows deferring each frame's processing. This function is generally used to stabilize framerate.
-* _**Threshold**_: This value adjusts the sensibility of the predictions. Lower values are more liberal in the prediction, aiming to overestimate the pupil's real size. Higher values tend to produce masks with a more strict criterion and underestimate the real pupil size.
-* _**Morphology**_: enables/disables the [Mathematical Morphology](https://en.wikipedia.org/wiki/Mathematical_morphology) postprocessing
 
 ## TRIGGERS
 
