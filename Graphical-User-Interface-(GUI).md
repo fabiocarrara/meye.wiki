@@ -31,7 +31,7 @@ _**NOTE**: files are not uploaded, they will be loaded locally on the browser._
 
 [[images/MODEL.png|alt=Model Section]]
 
-Dropdown menu that allows choosing different [[models|MEYE-Models]]
+Dropdown menu that allows choosing different [[models|MEYE-Models]].
 
 
 ## DEMOS
@@ -50,7 +50,7 @@ The DEMOS section contains three buttons to see prerecorded [pupillometry](https
 This section allows adjusting the output of MEYE. 
 * _**Periods (ms)**_: allows deferring each frame's processing. This function is generally used to stabilize framerate.
 * _**Threshold**_: This value adjusts the sensibility of the predictions. Lower values are more liberal in the prediction, aiming to overestimate the pupil's real size. Higher values tend to produce masks with a more strict criterion and underestimate the real pupil size.
-* _**Morphology**_: enables/disables the [Mathematical Morphology](https://en.wikipedia.org/wiki/Mathematical_morphology) postprocessing.
+* _**Morphology**_: enables/disables the [Mathematical Morphology](https://en.wikipedia.org/wiki/Mathematical_morphology) postprocessing. Enabling this function allows refining the predicted pupil area by eliminating duplicated predictions.
 
 
 ## TRIGGERS
@@ -58,7 +58,11 @@ This section allows adjusting the output of MEYE.
 [[images/TRIGGERS.png|alt=Triggers Section]]
 
 This section allows controlling the input trigger events during recording or streaming videos.
-Triggers can be accessed through keystroke: _**Trigger_1**_ (Q),  _**Trigger_2**_ (W),  _**Trigger_3**_ (E),  _**Trigger_4**_ (R).
+Triggers can be accessed through keystrokes:  
+*_**Trigger_1**_: (Q),  
+*_**Trigger_2**_: (W),  
+*_**Trigger_3**_: (E),  
+*_**Trigger_4**_: (R).  
 An alternative way to trigger keystrokes using Arduino is described [[here| Triggering]].
 
 
