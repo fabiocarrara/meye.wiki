@@ -59,10 +59,11 @@ This section allows adjusting the output of MEYE.
 
 This section allows controlling the input trigger events during recording or streaming videos.
 Triggers can be accessed through keystrokes:  
-*_**Trigger_1**_: (Q),  
-*_**Trigger_2**_: (W),  
-*_**Trigger_3**_: (E),  
-*_**Trigger_4**_: (R).  
+* _**Trigger_1**_: (Q),  
+* _**Trigger_2**_: (W),  
+* _**Trigger_3**_: (E),  
+* _**Trigger_4**_: (R).  
+
 An alternative way to trigger keystrokes using Arduino is described [[here| Triggering]].
 
 
@@ -77,7 +78,7 @@ An alternative way to trigger keystrokes using Arduino is described [[here| Trig
 
 [[images/PREVIEW.png|alt=Preview Section]]
 
-This section contains the real-time preview of the ROI image with all the preprocessing applied.
+This section contains the real-time preview of the ROI image that is fed to the model for predictions. This image has all the preprocessing steps applied so that the user can have visual feedback while optimizing the preprocessing parameters.
 
 ## ROI
 
@@ -94,13 +95,12 @@ You can also adjust ROI size, and position using [Drag&Drop](https://en.wikipedi
 
 [[images/PREPROCESS.png|alt=PREPROCESS Section]]
 
-Image enhancements tools, allowing the manual editing of image parameters:
-
-* _**Contrast**_ Slider that allows to change the image contrast
-* _**Brightness**_ Slider that allows to image brightness
-* _**Gamma**_ Slider that allows to image gamma
-* _**Invert**_ Checkbox that allows to divert image color (useful in particular in 2-photon experiments)
-* _**Reset**_ Button to restore default values
+Image enhancements tools, allowing the manual editing of image parameters:  
+* _**Contrast**_: Slider that allows to change the image contrast.
+* _**Brightness**_: Slider that allows to image brightness.
+* _**Gamma**_: Slider that allows to image gamma.
+* _**Invert**_: Checkbox that allows to invert image color (useful in particular in 2-photon experiments).
+* _**Reset**_: Button to restore default values.
 
 
 ## PLOT 
