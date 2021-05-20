@@ -7,16 +7,17 @@
 After opening the web page, wait until the GUI and the [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network) model are loaded. After that, you can also use MEYE offline without any internet connection.
 MEYE has been tested on up-to-date versions of [Microsoft Edge](https://www.microsoft.com/en-us/edge), [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) and [Google Chrome](https://www.google.com/chrome/?brand=BNSD&gclid=CjwKCAiAsOmABhAwEiwAEBR0Zjw-o6Wv4nA7GD7v4FDw_8J7ZMMEpoOXZT7BFE7b-QlFlgxSAzAhgBoCfeUQAvD_BwE&gclsrc=aw.ds).
 
+## *How to use it* guide
 
-[[HARDWARE & GUI|Hardware-and-GUI]]
+* [[HARDWARE & GUI|Hardware-and-GUI]]
 
-[[MODELS|MEYE-Models]]
+* [[MODELS|MEYE-Models]]
 
-[[TRIGGERING|Triggering]]
+* [[TRIGGERING|Triggering]]
 
-[[HARDWARE, IMAGE PARAMETERS AND COMMON ISSUES| Hardware,-Image-Parameters-and-common-issues]]
+* [[HARDWARE, IMAGE PARAMETERS AND COMMON ISSUES| Hardware,-Image-Parameters-and-common-issues]]
 
-[[FUTURE DEVELOPEMNTS|Future-Developments]]
+* [[FUTURE DEVELOPEMNTS|Future-Developments]]
 
 
 
