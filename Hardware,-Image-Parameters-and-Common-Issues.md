@@ -1,4 +1,19 @@
 This section lists the best practices to use MEYE.
+
+# HARDWARE REQUIREMENTS
+Ideally, any plug&play USB camera should work. We tested only USB [M12 lens ](https://en.wikipedia.org/wiki/S-mount_(CCTV_lens)) near-[infrared](https://en.wikipedia.org/wiki/Infrared) (850nm and 940nm) webcams. These webcams are really cheap and can be found easily online. The setup used in humans is composed of:
+* _**[USB CAMERA](https://www.amazon.it/gp/product/B08GLRY4LJ/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)**_ (Remove or cover the light sensor on this camera to keep active the IR LEDs)
+* _**[VARIFOCAL OBJECTIVE](https://www.amazon.it/TOOGOO-obiettivo-pollici-varifocale-sicurezza/dp/B07BNJCD18/ref=dp_prsubs_1?pd_rd_i=B07BNJCD18&psc=1)**_ 
+* _**[IR LIGHT SOURCE](https://www.amazon.it/gp/product/B01M0DBHOB/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)**_ (Remove or cover the light sensor on this illuminator to keep active the IR LEDs)
+* _**[IR POWER SUPPLY](https://www.amazon.it/gp/product/B01AA83VHA/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)**_
+
+Depending on the arrangement of your setup, you should buy a [camera tripod](https://www.amazon.com/UBeesize-Horizontal-Adjustable-Recording-Photography/dp/B085ZD5QRZ/ref=sr_1_20?dchild=1&keywords=camera+tripod&qid=1615534831&sr=8-20). 
+For stable recordings use a head fixation system:
+* [Chin rest](https://github.com/nimh-nif/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments) on humans
+* [Head fixation system](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075450/) on mouse 
+
+
+
 # Hardware
 ## IR Illuminators
 The most important factor in obtaining the best performances is to use the right illumination.
