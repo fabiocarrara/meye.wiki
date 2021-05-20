@@ -3,8 +3,8 @@ In this section, the various commands and buttons for using the web GUI are expl
 
 The GUI is composed of the following menus:
 * [Input (Camera)/(file)](#input)
-* Model
-* Demos
+* [Model](#model)
+* [Demos](#demos)
 * Prediction
 * Triggers
 * Options
@@ -24,6 +24,15 @@ This section allows to choose a file from the hard disk or enable real-time inpu
 * _**Choose File**_ [allows to load a movie from the hard disk] _**NOTE**: files are not uploaded, they will be loaded locally on the browser._
 * _**Enable Webcam**_ [allows access to a computer webcam. If there is more than one webcam connected to the computer, the browser will ask which webcam to use.]
 
+
+
+## MODEL
+
+[[images/MODEL.png|alt=Model Section]]
+
+Dropdown menu that allows choosing different [[models|MEYE-Models]]
+
+
 ## DEMOS
 
 [[images/DEMOS.png|alt=Demo Section]]
@@ -34,12 +43,6 @@ The DEMOS section contains three buttons to see prerecorded [pupillometry](https
 * _**2P Mouse**_: Prerecorded mouse eye during [2-photon](https://en.wikipedia.org/wiki/Two-photon_excitation_microscopy) [calcium imaging](https://en.wikipedia.org/wiki/Calcium_imaging)
 
 
-
-## MODEL
-
-[[images/MODEL.png|alt=Model Section]]
-
-Dropdown menu that allows choosing different [[models|MEYE-Models]]
 
 ## ROI
 
